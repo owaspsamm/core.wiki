@@ -1,1 +1,3 @@
-Welcome to the core wiki!
+Various documentation will be created here:
+
+* [SAMM Pipeline](SAMM-Pipeline)
